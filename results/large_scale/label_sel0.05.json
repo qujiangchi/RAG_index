@@ -1,0 +1,128 @@
+[
+  {
+    "algorithm": "bruteforce",
+    "dataset": "large_label_sel0.05",
+    "k": 10,
+    "build_time_sec": 1.0510999345569871e-05,
+    "index_size_mb": 24.4140625,
+    "peak_memory_mb": 49.65141296386719,
+    "query_time_sec": 34.32556342099997,
+    "qps": 5.82656131662044,
+    "recall": 1.0,
+    "selectivity": null,
+    "filter_type": null,
+    "extra_params": {}
+  },
+  {
+    "algorithm": "hnsw",
+    "dataset": "large_label_sel0.05",
+    "k": 10,
+    "build_time_sec": 38.45252321699991,
+    "index_size_mb": 36.62109375,
+    "peak_memory_mb": 36.62109375,
+    "query_time_sec": 0.6342354129997148,
+    "qps": 315.34032301045596,
+    "recall": 0.8295000000000001,
+    "selectivity": null,
+    "filter_type": null,
+    "extra_params": {
+      "ef_search": 20
+    }
+  },
+  {
+    "algorithm": "hnsw",
+    "dataset": "large_label_sel0.05",
+    "k": 10,
+    "build_time_sec": 38.866935899000055,
+    "index_size_mb": 36.62109375,
+    "peak_memory_mb": 36.62109375,
+    "query_time_sec": 1.3780217350004023,
+    "qps": 145.13559178363874,
+    "recall": 0.9485000000000001,
+    "selectivity": null,
+    "filter_type": null,
+    "extra_params": {
+      "ef_search": 50
+    }
+  },
+  {
+    "algorithm": "hnsw",
+    "dataset": "large_label_sel0.05",
+    "k": 10,
+    "build_time_sec": 38.49222725100026,
+    "index_size_mb": 36.62109375,
+    "peak_memory_mb": 36.62109375,
+    "query_time_sec": 2.3164430580000044,
+    "qps": 86.33926886710445,
+    "recall": 0.9865,
+    "selectivity": null,
+    "filter_type": null,
+    "extra_params": {
+      "ef_search": 100
+    }
+  },
+  {
+    "algorithm": "hnsw_postfilter",
+    "dataset": "large_label_sel0.05",
+    "k": 10,
+    "build_time_sec": 38.25915797700054,
+    "index_size_mb": 36.62109375,
+    "peak_memory_mb": 36.62109375,
+    "query_time_sec": 0.15950134357158927,
+    "qps": 1253.907932820852,
+    "recall": 0.45150000000000007,
+    "selectivity": null,
+    "filter_type": null,
+    "extra_params": {
+      "overfetch_factor": 10
+    }
+  },
+  {
+    "algorithm": "hnsw_postfilter",
+    "dataset": "large_label_sel0.05",
+    "k": 10,
+    "build_time_sec": 38.20262869399994,
+    "index_size_mb": 36.62109375,
+    "peak_memory_mb": 36.62109375,
+    "query_time_sec": 0.2551516629998787,
+    "qps": 783.8475267946621,
+    "recall": 0.6665000000000001,
+    "selectivity": null,
+    "filter_type": null,
+    "extra_params": {
+      "overfetch_factor": 20
+    }
+  },
+  {
+    "algorithm": "sieve",
+    "dataset": "large_label_sel0.05",
+    "k": 10,
+    "build_time_sec": 39.63491790700027,
+    "index_size_mb": 0.0,
+    "peak_memory_mb": 1.0307197570800781,
+    "query_time_sec": 0.0370023902857091,
+    "qps": 5405.056226252582,
+    "recall": 0.8775,
+    "selectivity": null,
+    "filter_type": null,
+    "extra_params": {
+      "budget_mb": 100
+    }
+  },
+  {
+    "algorithm": "sieve",
+    "dataset": "large_label_sel0.05",
+    "k": 10,
+    "build_time_sec": 54.74033082200003,
+    "index_size_mb": 0.0,
+    "peak_memory_mb": 0.4051971435546875,
+    "query_time_sec": 0.09606348645460953,
+    "qps": 2081.9564996165423,
+    "recall": 0.8775,
+    "selectivity": null,
+    "filter_type": null,
+    "extra_params": {
+      "budget_mb": 200
+    }
+  }
+]

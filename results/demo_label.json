@@ -1,0 +1,112 @@
+[
+  {
+    "algorithm": "bruteforce",
+    "dataset": "synthetic",
+    "k": 10,
+    "build_time_sec": 5.065000095783034e-06,
+    "index_size_mb": 0.6103515625,
+    "peak_memory_mb": 1.332000732421875,
+    "query_time_sec": 1.2564255250003953,
+    "qps": 159.1817390051329,
+    "recall": 1.0,
+    "selectivity": null,
+    "filter_type": null,
+    "extra_params": {}
+  },
+  {
+    "algorithm": "hnsw",
+    "dataset": "synthetic",
+    "k": 10,
+    "build_time_sec": 0.23287984399985362,
+    "index_size_mb": 1.220703125,
+    "peak_memory_mb": 1.220703125,
+    "query_time_sec": 0.13462779449992013,
+    "qps": 1485.5773337363753,
+    "recall": 0.9680000000000001,
+    "selectivity": null,
+    "filter_type": null,
+    "extra_params": {
+      "ef_search": 10
+    }
+  },
+  {
+    "algorithm": "hnsw",
+    "dataset": "synthetic",
+    "k": 10,
+    "build_time_sec": 0.1980221869998786,
+    "index_size_mb": 1.220703125,
+    "peak_memory_mb": 1.220703125,
+    "query_time_sec": 0.22552892939984304,
+    "qps": 886.8041919598595,
+    "recall": 0.9995,
+    "selectivity": null,
+    "filter_type": null,
+    "extra_params": {
+      "ef_search": 30
+    }
+  },
+  {
+    "algorithm": "hnsw",
+    "dataset": "synthetic",
+    "k": 10,
+    "build_time_sec": 0.21496397400005662,
+    "index_size_mb": 1.220703125,
+    "peak_memory_mb": 1.220703125,
+    "query_time_sec": 0.3467077776667793,
+    "qps": 576.8546680606049,
+    "recall": 1.0,
+    "selectivity": null,
+    "filter_type": null,
+    "extra_params": {
+      "ef_search": 50
+    }
+  },
+  {
+    "algorithm": "hnsw",
+    "dataset": "synthetic",
+    "k": 10,
+    "build_time_sec": 0.21976015200016263,
+    "index_size_mb": 1.220703125,
+    "peak_memory_mb": 1.220703125,
+    "query_time_sec": 0.4849887343334558,
+    "qps": 412.38071287340307,
+    "recall": 1.0,
+    "selectivity": null,
+    "filter_type": null,
+    "extra_params": {
+      "ef_search": 80
+    }
+  },
+  {
+    "algorithm": "sieve",
+    "dataset": "synthetic",
+    "k": 10,
+    "build_time_sec": 0.29319073999977263,
+    "index_size_mb": 0.0,
+    "peak_memory_mb": 0.179473876953125,
+    "query_time_sec": 0.3573270469999746,
+    "qps": 559.7113391755487,
+    "recall": 1.0,
+    "selectivity": null,
+    "filter_type": null,
+    "extra_params": {
+      "budget_mb": 50
+    }
+  },
+  {
+    "algorithm": "sieve",
+    "dataset": "synthetic",
+    "k": 10,
+    "build_time_sec": 0.36458498100000725,
+    "index_size_mb": 0.0,
+    "peak_memory_mb": 0.18050670623779297,
+    "query_time_sec": 0.3523310143333826,
+    "qps": 567.6480124192418,
+    "recall": 1.0,
+    "selectivity": null,
+    "filter_type": null,
+    "extra_params": {
+      "budget_mb": 100
+    }
+  }
+]
